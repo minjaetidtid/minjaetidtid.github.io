@@ -62,6 +62,20 @@ My primary research interest includes:
   <tr style="border:none;">
     <td style="width:260px; vertical-align:top; border:none; padding:8px 0;">
       <div style="width:260px;height:150px;background:white;display:flex;align-items:center;justify-content:center;overflow:hidden;border:2px dashed #ccc;border-radius:8px;">
+        <img src="/assets/css/TopoGIP.png" style="width:260px;height:auto;display:block;">
+      </div>
+    </td>
+    <td style="vertical-align:top; border:none; padding-left:16px; width:75%;">
+      <strong>TopoGIP: Topology-Aware Graph-Image Pre-training for Lithography Hotspot Detection</strong><br/>
+      <a href="https://about:blank">[paper]</a><br/>
+      Jaejin Lee*, Yechan Hwang*, <strong>Minjae Jeong</strong>*, Won Hwa Kim <em>(* equal contribution)</em><br/>
+      <span style="color:purple">UnderReview</span> 
+    </td>
+  </tr>
+
+  <tr style="border:none;">
+    <td style="width:260px; vertical-align:top; border:none; padding:8px 0;">
+      <div style="width:260px;height:150px;background:white;display:flex;align-items:center;justify-content:center;overflow:hidden;border:2px dashed #ccc;border-radius:8px;">
         <img src="/assets/css/guardflow.png" style="width:260px;height:auto;display:block;">
       </div>
     </td>
@@ -72,7 +86,6 @@ My primary research interest includes:
       <span style="color:purple">ICLR 2027</span> 
     </td>
   </tr>
-  
   <tr style="border:none;">
     <td style="width:260px; vertical-align:top; border:none; padding:8px 0;">
       <div style="width:260px;height:150px;background:white;display:flex;align-items:center;justify-content:center;overflow:hidden;border:2px dashed #ccc;border-radius:8px;">
@@ -85,20 +98,6 @@ My primary research interest includes:
       Yechan Hwang*, <strong>Minjae Jeong</strong>*, Jaeyoon Sim, Guorong Wu, Won Hwa Kim <em>(* equal contribution)</em><br/>
       <span style="color:purple">ICLR 2027</span><br/>
       <mark class="purple">Bronze prize at 32th Samsung Humantech Paper Award</mark>
-    </td>
-  </tr>
-
-  <tr style="border:none;">
-    <td style="width:260px; vertical-align:top; border:none; padding:8px 0;">
-      <div style="width:260px;height:150px;background:white;display:flex;align-items:center;justify-content:center;overflow:hidden;border:2px dashed #ccc;border-radius:8px;">
-        <img src="/assets/css/TopoGIP.png" style="width:260px;height:auto;display:block;">
-      </div>
-    </td>
-    <td style="vertical-align:top; border:none; padding-left:16px; width:75%;">
-      <strong>TopoGIP: Topology-Aware Graph-Image Pre-training for Lithography Hotspot Detection</strong><br/>
-      <a href="https://about:blank">[paper]</a><br/>
-      Jaejin Lee*, Yechan Hwang*, <strong>Minjae Jeong</strong>*, Won Hwa Kim <em>(* equal contribution)</em><br/>
-      <span style="color:purple">UnderReview</span> 
     </td>
   </tr>
 
@@ -144,7 +143,6 @@ My primary research interest includes:
       <span style="color:purple">MICCAI 2026</span>
     </td>
   </tr>
-  
   <tr style="border:none;">
     <td style="width:260px; vertical-align:top; border:none; padding:8px 0;">
       <div style="width:260px;height:150px;background:white;display:flex;align-items:center;justify-content:center;overflow:hidden;border:2px dashed #ccc;border-radius:8px;">
@@ -158,7 +156,6 @@ My primary research interest includes:
       <span style="color:purple">MICCAI 2026</span> <span style="color:red">(Early Accept: ~9%)</span>
     </td>
   </tr>
-  
   <tr style="border:none;">
     <td style="width:260px; vertical-align:top; border:none; padding:8px 0;">
       <div style="width:260px;height:150px;background:white;display:flex;align-items:center;justify-content:center;overflow:hidden;border:2px dashed #ccc;border-radius:8px;">
