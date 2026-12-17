@@ -67,7 +67,7 @@ My primary research interest includes:
     </td>
     <td style="vertical-align:top; border:none; padding-left:16px; width:75%;">
       <strong>GuardFlow: Image Immunization via Trajectory Disruption against Flow-Based Image Editing</strong><br/>
-      <a href="https://about:blank">[paper]</a><br/>
+      <a href="https://openreview.net/pdf?id=H4nbHHmwDq">[paper]</a><br/>
       Seungjoo Lee*, <strong>Minjae Jeong</strong>*, Jaejin Lee, Won Hwa Kim <em>(* equal contribution)</em><br/>
       <span style="color:purple">ICLR 2027</span> 
     </td>
@@ -81,7 +81,7 @@ My primary research interest includes:
     </td>
     <td style="vertical-align:top; border:none; padding-left:16px; width:75%;">
       <strong>Mixture of Wavelets on Simplicial Complex for Analysis of Brain Connectome with Neurodegeneration</strong><br/>
-      <a href="https://about:blank">[paper]</a><br/>
+      <a href="https://openreview.net/pdf?id=WLQIFZs0pZ">[paper]</a><br/>
       Yechan Hwang*, <strong>Minjae Jeong</strong>*, Jaeyoon Sim, Guorong Wu, Won Hwa Kim <em>(* equal contribution)</em><br/>
       <span style="color:purple">ICLR 2027</span><br/>
       <mark class="purple">Bronze prize at 32th Samsung Humantech Paper Award</mark>
