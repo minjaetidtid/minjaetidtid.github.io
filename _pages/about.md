@@ -26,6 +26,7 @@ My primary research interest includes:
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 2 papers accepted to **ICLR 2027**.
 - *2026.08*: &nbsp;🎉🎉 A paper accepted to **EMNLP Findings 2026**.
 - *2026.06*: &nbsp;🎉🎉 A paper accepted to **ECCV 2026**.
 - *2026.06*: &nbsp;🎉🎉 2 papers in total accepted to **MICCAI 2026**
@@ -68,7 +69,7 @@ My primary research interest includes:
       <strong>GuardFlow: Image Immunization via Trajectory Disruption against Flow-Based Image Editing</strong><br/>
       <a href="https://about:blank">[paper]</a><br/>
       Seungjoo Lee*, <strong>Minjae Jeong</strong>*, Jaejin Lee, Won Hwa Kim <em>(* equal contribution)</em><br/>
-      <span style="color:purple">UnderReview</span> 
+      <span style="color:purple">ICLR 2027</span> 
     </td>
   </tr>
   
@@ -79,10 +80,10 @@ My primary research interest includes:
       </div>
     </td>
     <td style="vertical-align:top; border:none; padding-left:16px; width:75%;">
-      <strong>Mixture of Spectral Wavelets on Simplicial Complex: Analysis of Brain Connectome with Neurodegeneration</strong><br/>
+      <strong>Mixture of Wavelets on Simplicial Complex for Analysis of Brain Connectome with Neurodegeneration</strong><br/>
       <a href="https://about:blank">[paper]</a><br/>
-      Yechan Hwang*, <strong>Minjae Jeong</strong>*, Jaeyoon Sim, Won Hwa Kim <em>(* equal contribution)</em><br/>
-      <span style="color:purple">UnderReview</span><br/>
+      Yechan Hwang*, <strong>Minjae Jeong</strong>*, Jaeyoon Sim, Guorong Wu, Won Hwa Kim <em>(* equal contribution)</em><br/>
+      <span style="color:purple">ICLR 2027</span><br/>
       <mark class="purple">Bronze prize at 32th Samsung Humantech Paper Award</mark>
     </td>
   </tr>
